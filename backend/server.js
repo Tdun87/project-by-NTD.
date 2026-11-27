@@ -58,7 +58,7 @@ app.use(cors({
 }));
 app.use(express.json({ limit: "2mb" }));
 
-app.get(["/", "/index.html", "/demo.html"], (_req, res) => {
+app.get(["/", "/index.html", "/index.html"], (_req, res) => {
   res.sendFile(path.join(FRONTEND_ROOT, "index.html"));
 });
 app.get("/styles.css", (_req, res) => {

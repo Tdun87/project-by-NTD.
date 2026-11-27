@@ -428,8 +428,8 @@
     try {
       const res = await fetch("./index.html", { method: "HEAD" });
       if (res.ok) return "./index.html";
-      const demoRes = await fetch("./demo.html", { method: "HEAD" });
-      if (demoRes.ok) return "./demo.html";
+      const demoRes = await fetch("./index.html", { method: "HEAD" });
+      if (demoRes.ok) return "./index.html";
     } catch {
       // Fallback to root path on static hosting
     }
